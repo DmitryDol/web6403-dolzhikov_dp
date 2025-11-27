@@ -1,0 +1,108 @@
+<!-- login.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизация - Roadmap.track</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>Roadmap<span class="accent">.track</span></h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="my_roadmaps.html">Мои роадмапы</a></li>
+                    <li><a href="about.html">О проекте</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-primary">Войти</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="login-container">
+            <div class="login-card">
+                <h2 class="login-card__title">Вход в систему</h2>
+                <p class="login-card__subtitle">Войдите, чтобы продолжить работу с роадмапами</p>
+                
+                <form id="loginForm" class="login-form">
+                    <div class="form__group">
+                        <label for="username" class="form__label">Логин</label>
+                        <input 
+                            type="text" 
+                            id="username" 
+                            name="username" 
+                            class="form__input" 
+                            placeholder="Введите ваш логин"
+                            required
+                        >
+                    </div>
+
+                    <div class="form__group">
+                        <label for="password" class="form__label">Пароль</label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            class="form__input" 
+                            placeholder="Введите пароль"
+                            required
+                        >
+                    </div>
+
+                    <div class="form__group form__group--checkbox">
+                        <label class="form__checkbox-label">
+                            <input 
+                                type="checkbox" 
+                                id="remember" 
+                                name="remember" 
+                                class="form__checkbox"
+                            >
+                            <span>Запомнить меня</span>
+                        </label>
+                    </div>
+
+                    <div class="form__group form__group--checkbox">
+                        <label class="form__checkbox-label">
+                            <input 
+                                type="checkbox" 
+                                id="agreement" 
+                                name="agreement" 
+                                class="form__checkbox"
+                                required
+                            >
+                            <span>Я согласен с обработкой персональных данных</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="form__button btn btn-primary">
+                        Войти
+                    </button>
+
+                    <div class="form__footer">
+                        <a href="#" class="form__link">Забыли пароль?</a>
+                        <span class="form__separator">•</span>
+                        <a href="#" class="form__link">Регистрация</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Roadmap.track - Лабораторная работа по Web-программированию</p>
+        </div>
+    </footer>
+
+    <script src="login.js"></script>
+</body>
+</html>
