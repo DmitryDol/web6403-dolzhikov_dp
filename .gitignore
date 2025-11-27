@@ -1,0 +1,40 @@
+lab4/node_modules/*
+complete_frontend/node_modules/*
+lab4/dist/
+complete_frontend/dist/
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build artifacts
+dist/
+build/
+*.min.js
+*.map
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.*.local
+
+# IDE and OS specific files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test coverage reports
+coverage/
+
+# npm debug logs
+npm-debug.log*
+
+# Yarn lock files (if not using npm)
+yarn-error.log
+
+# Other common ignored files
+tmp/
